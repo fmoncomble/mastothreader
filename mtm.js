@@ -3178,7 +3178,8 @@ document.addEventListener('DOMContentLoaded', async function () {
 					gifPreview.setAttribute(
 						'ref',
 						bskyCrosspost
-							? r.images.downsized.url
+							? r.images.downsized?.url ||
+									r.images.downsized_large.url
 							: r.images.original.url,
 					);
 					gifResults.appendChild(gifPreview);
