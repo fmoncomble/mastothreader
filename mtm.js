@@ -4054,7 +4054,7 @@ document.addEventListener('DOMContentLoaded', async function () {
 			let siteCard = {
 				$type: 'app.bsky.embed.external',
 				external: {
-					uri: cardData.url,
+					uri: cardData.url || thisUrl,
 					title: cardData.title,
 					description: cardData.description,
 				},

@@ -1,3 +1,19 @@
+@font-face {
+	font-family: 'Nexa Bold';
+	src: url('c9f309b3d47969ecac64a77a6c672594.eot');
+	src:
+		url('fonts/c9f309b3d47969ecac64a77a6c672594.eot')
+			format('embedded-opentype'),
+		url('fonts/c9f309b3d47969ecac64a77a6c672594.woff') format('woff'),
+		url('fonts/c9f309b3d47969ecac64a77a6c672594.woff2') format('woff2'),
+		url('fonts/c9f309b3d47969ecac64a77a6c672594.ttf') format('truetype'),
+		url('fonts/c9f309b3d47969ecac64a77a6c672594.svg#Nexa Bold')
+			format('svg');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
 :root {
 	color-scheme: light dark;
 }
@@ -64,19 +80,19 @@ svg#svg846 {
 
 @media (prefers-color-scheme: dark) {
 	.masto-head {
-		fill: #6147e6;
+		fill: #6364ff;
 	}
 	.masto-path,
 	.needle-path {
 		fill: #d9d9e8;
 	}
 	.threader-path {
-		fill: #6147e6;
+		fill: #6364ff;
 	}
 }
 
 *:focus-visible {
-	outline: 2px solid #6147e6;
+	outline: 2px solid #6364ff;
 }
 
 div#plugin-info {
@@ -286,7 +302,7 @@ button {
 	height: 30px;
 	padding: 5px;
 	color: light-dark(white, #d9d9e8);
-	background-color: #6147e6;
+	background-color: #563acc;
 	border: none;
 	border-radius: 4px;
 	cursor: pointer;
@@ -298,8 +314,9 @@ button#cancel-schedule-btn {
 	height: 28px;
 }
 
-button:hover {
-	background-color: #563acc;
+button#post-thread-btn:hover {
+	background-color: #6364ff;
+	border-color: #6364ff;
 }
 
 .content-container {
@@ -489,9 +506,9 @@ i {
 	cursor: pointer;
 }
 
-#btn-container i:hover {
-	color: light-dark(#6364ff, #dadade);
-}
+/* #btn-container i:hover {
+	color: light-dark(#2f0c7a, #563acc);
+} */
 
 .cw-div {
 	margin-top: 10px;
@@ -592,9 +609,14 @@ div#dl-msg {
 
 .add-post-btn,
 .delete-post-btn {
-	background-color: light-dark(#563acc, #6364ff);
-	border-color: light-dark(#563acc, #6364ff);
+	background-color: #563acc;
+	border-color: #563acc;
 	margin: auto 0;
+}
+
+.add-post-btn:hover {
+	background-color: #6364ff;
+	border-color: #6364ff;
 }
 
 .delete-post-btn,
@@ -1220,7 +1242,7 @@ span.slider {
 	bottom: 0;
 	left: 0;
 	right: 0;
-	background-color: #d9d9d9;
+	background-color: light-dark(#d9d9d9, #9c9cc9);
 	height: 1.2rem;
 	width: 2.2rem;
 	border-radius: 0.6rem;
@@ -1617,7 +1639,7 @@ button.switch {
 	width: 2.2rem;
 	border-radius: 0.6rem;
 	padding: 0 0.1rem;
-	background-color: #d9d9d9;
+	background-color: light-dark(#d9d9d9, #9c9cc9);
 	transition: background-color 0.4s;
 }
 
@@ -1730,6 +1752,11 @@ input.lang-input:focus {
 	display: none;
 }
 
+input::placeholder,
+textarea::placeholder {
+	color: light-dark(#808080, #9c9cc9);
+}
+
 @media screen and (max-width: 600px) {
 	body {
 		width: auto;
@@ -1768,7 +1795,7 @@ input.lang-input:focus {
 	}
 
 	#btn-container i:hover {
-		color: light-dark(#563acc, #8886ff);
+		color: light-dark(#2f0c7a, #563acc);
 	}
 
 	#logged-in-as {
